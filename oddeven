@@ -1,0 +1,8 @@
+let arr=[2,3,4,5,7];
+for(let i=0;i<=arr.lenghth;i++){
+if(arr[i]%2==0){
+}
+console.log(even number)
+}else{
+console.log(odd);
+}
